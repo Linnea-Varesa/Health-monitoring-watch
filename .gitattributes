@@ -1,0 +1,27 @@
+# 统一换行符，避免 Windows CRLF 造成的 diff 噪声
+* text=auto
+
+# 源码与文档使用 LF
+*.c    text eol=lf
+*.h    text eol=lf
+*.s    text eol=lf
+*.py   text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.ioc  text eol=lf
+
+# Windows 批处理与 Keil 工程保持 CRLF
+*.bat      text eol=crlf
+*.uvprojx  text eol=crlf
+*.uvoptx   text eol=crlf
+
+# 二进制资源不做换行转换
+*.pdf  binary
+*.zip  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.3mf  binary
+*.lib  binary
+*.a    binary
+*.rar  binary

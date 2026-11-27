@@ -1,0 +1,7 @@
+Project4_MainCode_V3_GUI validation
+
+- Keil project XML parsed successfully.
+- 40 referenced project files checked; 0 missing.
+- Modified C modules passed host GCC syntax checking with STM32H723/HAL include paths.
+- Python GUI passed py_compile.
+- This environment does not include Keil ARM Compiler, so final Keil compile/link and hardware behavior must be verified on the user's PC.

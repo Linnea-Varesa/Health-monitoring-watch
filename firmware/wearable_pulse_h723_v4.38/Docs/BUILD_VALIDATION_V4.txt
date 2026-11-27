@@ -1,0 +1,27 @@
+Project4_MainCode_V4_SYNC_GUI validation
+=======================================
+
+Completed in the build environment:
+
+1. Keil project XML parsed successfully.
+2. Project/target/output names updated to PROJECT4_MAIN_V4_SYNC_GUI.
+3. Python upper-computer program passed `python -m py_compile`.
+4. Modified core C files passed Clang C11 syntax and printf-format checks:
+   - Src/p4_excitation.c
+   - Src/p4_ads8685.c
+   - Src/p4_sensor.c
+   - Src/p4_app.c
+5. Full source tree was syntax-scanned against the included STM32H7 HAL/CMSIS headers.
+6. Synchronous-demodulation math was independently simulated with multiple
+   amplitudes and phase offsets; recovered amplitudes matched the injected
+   amplitudes within integer rounding.
+
+Not completed here:
+
+- Keil ARMCC/ARMCLANG link and HEX generation, because the Keil compiler is not
+  installed in this environment.
+- Physical-board verification of OFF/ON thresholds and pressure direction.
+
+Required on the user's PC:
+
+Keil Rebuild -> confirm 0 Error -> Download -> run Tools/run_upper.bat.

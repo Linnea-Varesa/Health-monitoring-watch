@@ -1,0 +1,22 @@
+Project4_MainCode_V2_Sensor validation
+
+Validated items:
+- Keil project XML parsed successfully.
+- 40 project-referenced files found; 0 missing.
+- p4_sensor.c is included in the Keil project.
+- Host Clang C99 syntax checks passed for:
+  Src/main.c
+  Src/p4_peripherals.c
+  Src/p4_excitation.c
+  Src/p4_ads8685.c
+  Src/p4_sensor.c
+  Src/p4_pulse.c
+  Src/p4_app.c
+- Python syntax check passed for Tools/pulse_monitor.py.
+- Sensor processing host test passed:
+  zero calibration completes;
+  signed delta, filtered relative pressure and 0-100% mapping update.
+
+Important:
+- The USB CDC implementation is kept from the V1 firmware that enumerated successfully on the real board.
+- This environment does not contain Keil ARMCC, so the final Keil compile/link and real hardware behavior must be verified by Rebuild + Download on the user's computer.

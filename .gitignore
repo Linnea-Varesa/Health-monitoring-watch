@@ -1,0 +1,44 @@
+# Keil / MDK 编译产物
+Objects/
+Listings/
+DebugConfig/
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.lst
+*.map
+*.axf
+*.hex
+*.sct
+*.build_log.htm
+*.htm
+
+# Keil 个人 IDE 状态（含窗口布局、最近文件路径，与代码无关）
+*.uvguix.*
+*.uvguix
+*.bak
+
+# 第三方参考资料包（过大，不进仓库）
+P169H002-CTP资料/
+P169H002-CTP资料.zip
+*.rar
+
+# 系统与编辑器杂项
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# Python 虚拟环境
+.venv/
+venv/
+env/
+
+# 上位机运行产物
+*.csv
+!docs/**/*.csv
